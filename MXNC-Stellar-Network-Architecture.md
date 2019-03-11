@@ -1,5 +1,3 @@
-# Network Architecture
-
 ## **List of Servers**
 1. mxnc-node01.distributedledger.com
 2. mxnc-node02.distributedledger.com
