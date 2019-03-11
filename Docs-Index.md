@@ -1,1 +1,1 @@
-1) [Network Architecture Overview](//distributedledgerinc/mxnc-stellar/wiki/MXNC-Stellar-Network-Architecture)
+1) [Network Architecture Overview](https://github.com/distributedledgerinc/mxnc-stellar/wiki/MXNC-Stellar-Network-Architecture)
